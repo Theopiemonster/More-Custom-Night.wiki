@@ -19,24 +19,24 @@ Creates an object that is drawn onto the screen.
 Example: `faz.create_object("character", os.path.join("images", "guy.png"), 100, 100, 255, 60, 1.4, 1.1)`
 
 ## change_image
-`change_image(tag, image_path, width=100, height=100, opacity=255)`
+`change_image(tag, image_path, width=None, height=None, opacity=None)`
 
-Changes the image of a pre-existing object.
+Changes the image of an already existing object.
 * `tag` - The name of the object (str)
 * `image_path` - The directory to the new image (str)
-* `width` - Width of image (int, default 100)
-* `height` - Height of image (int, default 100)
-* `opacity` - Transparency of image (int, min 0, max 255, default 255)
+* `width` - Width of image, does not change if None (int, default None)
+* `height` - Height of image, does not change if None (int, default None)
+* `opacity` - Transparency of image, does not change if None (int, min 0, max 255, default None)
 
 Example: `faz.change_image("character", os.path.join("images", "guy2.png"), 255)`
 
 ## change_position
-`change_position(tag, x=0, y=0)`
+`change_position(tag, x=None, y=None)`
 
-Changes the x and y positions of a pre-existing object
+Changes the x and y positions of an already existing object
 * `tag` - The name of the object (str)
-* `x` - X position (int, default 0)
-* `y` - Y position (int, default 0)
+* `x` - X position, will not change if None (int, default None)
+* `y` - Y position, will not change if None (int, default None)
 
 Example: `faz.change_position("character", 0, 0)`
 
