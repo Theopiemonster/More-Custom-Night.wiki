@@ -10,7 +10,7 @@ Creates a sound object
 `pan` - Pan of the sound (float, default 0.0) (untested, may be buggy)
 
 ## play_sound
-`play_sound(tag)
+`play_sound(tag)`
 
 Plays a sound object
 `tag` - The name of the sound object (str)
