@@ -1,6 +1,6 @@
 This is how you create/edit objects using the FAZ class.
 
-### Basic Object Functions
+# Basic Object Functions
 
 ## create_object
 `create_object(tag, image_path, x=0, y=0, width=100, height=100, opacity=255, layer=100, xScroll=1.0, yScroll=1.0, visible=True)`
